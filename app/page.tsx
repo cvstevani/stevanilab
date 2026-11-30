@@ -119,9 +119,9 @@ const teamMembers = [
   { name: "Dielle P. Procópio", roleEn: "Postdoctoral Researcher", rolePt: "Pesquisadora de pós-doutorado", projectEn: "Adaptive evolution of Synechocystis sp. PCC6803 that produces PHB, with the goal of improving acetate consumption.", projectPt: "Evolução adaptativa de Synechocystis sp. PCC6803 produtora de PHB para melhor consumo de acetato.", photo: "/dielle-procopio.png" },
   { name: "Carlos Augusto Hruschka Diegues Fogaça", roleEn: "PhD Researcher", rolePt: "Pesquisador de doutorado", projectEn: "Production and development of bioluminescent plants.", projectPt: "Produção e desenvolvimento de plantas bioluminescentes." },
   { name: "Gustavo de Rezende", photo: "/gustavo-de-rezende.png", roleEn: "PhD Researcher", rolePt: "Pesquisador de doutorado", projectEn: "Bioenergetics and oxidative stress in bioluminescent fungi.", projectPt: "Bioenergética e estresse oxidativo em fungos bioluminescentes." },
-  { name: "Pedro Bongiorno Miragaia", roleEn: "PhD Researcher", rolePt: "Pesquisador de doutorado", projectEn: "Prospection, cultivation and characterization of bacterial biopolymers.", projectPt: "Prospecção, cultivo e caracterização de biopolímeros bacterianos.", photo: "/pedro-bongiorno-miragaia.png" },
-  { name: "Pedro M. Lopes", roleEn: "PhD Researcher", rolePt: "Pesquisador de doutorado", projectEn: "Hydroxylase and β-glycosyltransferase involved in equisetumpyrone biosynthesis in plants.", projectPt: "Hidroxilase e β-glicosiltransferase envolvidas na biossíntese de equisetumpirona em plantas.", photo: "/pedro-lopes.png" },
-  { name: "Sophia F. D. de Lima", roleEn: "PhD Researcher", rolePt: "Pesquisadora de doutorado", projectEn: "Protoplasts for genome editing in basidiomycetes.", projectPt: "Protoplastos para edição de genoma em basidiomicetos.", photo: "/sophia-de-lima.png" },
+  { name: "Pedro Bongiorno Miragaia", roleEn: "PhD Researcher", rolePt: "Pesquisador de doutorado", projectEn: "Prospection, cultivation and characterization of bacterial biopolymers.", projectPt: "Prospecção, cultivo e caracterização de biopolímeros bacterianos.", photo: "/pedro-miragaia.jpeg" },
+  { name: "Pedro M. Lopes", roleEn: "PhD Researcher", rolePt: "Pesquisador de doutorado", projectEn: "Hydroxylase and β-glycosyltransferase involved in equisetumpyrone biosynthesis in plants.", projectPt: "Hidroxilase e β-glicosiltransferase envolvidas na biossíntese de equisetumpirona em plantas.", photo: "/pedro-lopes.jpeg" },
+  { name: "Sophia F. D. de Lima", roleEn: "PhD Researcher", rolePt: "Pesquisadora de doutorado", projectEn: "Protoplasts for genome editing in basidiomycetes.", projectPt: "Protoplastos para edição de genoma em basidiomicetos.", photo: "/sophia-de-lima.jpeg" },
   { name: "Thiago da Mata", roleEn: "PhD Researcher", rolePt: "Pesquisador de doutorado", projectEn: "Mechanisms of triplet carbonyl generation and quenching.", projectPt: "Mecanismos de geração e desativação de carbonilas triplete.", photo: "/thiago-da-mata.jpg", profile: "http://lattes.cnpq.br/7156393132868578" },
   { name: "Dan P. Lima", roleEn: "Undergraduate Researcher", rolePt: "Pesquisador de iniciação científica", projectEn: "Preservation and identification of bioluminescent fungi.", projectPt: "Preservação e identificação de fungos bioluminescentes.", photo: "/dan-p-lima.jpg", profile: "https://lattes.cnpq.br/7308562858328784" },
   { name: "Emily Kathrin Ribeiro Silva", roleEn: "Undergraduate Researcher", rolePt: "Pesquisadora de iniciação científica", projectEn: "Bioinformatics and genome assembly.", projectPt: "Bioinformática e montagem de genomas.", photo: "/mika.jpg", profile: "https://bv.fapesp.br/pt/pesquisador/752642/emily-kathrin-ribeiro-silva/" },
@@ -132,7 +132,7 @@ const alumniGroups = [
     en: "Former postdoctoral researchers", pt: "Ex-pesquisadores de pós-doutorado",
     members: [
       ["Douglas M. M. Soares", "/alumni/douglas-soares.jpg", "https://scholar.google.com/citations?user=u0U0SOcAAAAJ&hl=pt-BR"],
-      ["Kevin A. J. Bayle", "/alumni/kevin-bayle.jpeg", "https://pe.linkedin.com/in/kevin-bayle-5b026487"],
+      ["Kevin A. J. Bayle", "/alumni/kevin-bayle-color.jpeg", "https://pe.linkedin.com/in/kevin-bayle-5b026487"],
     ],
   },
   {
