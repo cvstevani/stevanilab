@@ -121,11 +121,10 @@ const teamMembers = [
   { name: "Gustavo de Rezende", photo: "/gustavo-de-rezende.png", roleEn: "PhD Researcher", rolePt: "Pesquisador de doutorado", projectEn: "Bioenergetics and oxidative stress in bioluminescent fungi.", projectPt: "Bioenergética e estresse oxidativo em fungos bioluminescentes." },
   { name: "Pedro Bongiorno Miragaia", roleEn: "PhD Researcher", rolePt: "Pesquisador de doutorado", projectEn: "Prospection, cultivation and characterization of bacterial biopolymers.", projectPt: "Prospecção, cultivo e caracterização de biopolímeros bacterianos.", photo: "/pedro-bongiorno-miragaia.png" },
   { name: "Pedro M. Lopes", roleEn: "PhD Researcher", rolePt: "Pesquisador de doutorado", projectEn: "Hydroxylase and β-glycosyltransferase involved in equisetumpyrone biosynthesis in plants.", projectPt: "Hidroxilase e β-glicosiltransferase envolvidas na biossíntese de equisetumpirona em plantas.", photo: "/pedro-lopes.png" },
-  { name: "Samir V. F. Atum", roleEn: "PhD Researcher", rolePt: "Pesquisador de doutorado", projectEn: "Environmental metagenomics and phylogenetic analyses.", projectPt: "Metagenômica ambiental e análises filogenéticas.", photo: "/samir-atum-2026.jpg", profile: "http://lattes.cnpq.br/8022005156291218" },
   { name: "Sophia F. D. de Lima", roleEn: "PhD Researcher", rolePt: "Pesquisadora de doutorado", projectEn: "Protoplasts for genome editing in basidiomycetes.", projectPt: "Protoplastos para edição de genoma em basidiomicetos.", photo: "/sophia-de-lima.png" },
   { name: "Thiago da Mata", roleEn: "PhD Researcher", rolePt: "Pesquisador de doutorado", projectEn: "Mechanisms of triplet carbonyl generation and quenching.", projectPt: "Mecanismos de geração e desativação de carbonilas triplete.", photo: "/thiago-da-mata.jpg", profile: "http://lattes.cnpq.br/7156393132868578" },
   { name: "Dan P. Lima", roleEn: "Undergraduate Researcher", rolePt: "Pesquisador de iniciação científica", projectEn: "Preservation and identification of bioluminescent fungi.", projectPt: "Preservação e identificação de fungos bioluminescentes.", photo: "/dan-p-lima.jpg", profile: "https://lattes.cnpq.br/7308562858328784" },
-  { name: "Emily Kathrin Ribeiro Silva", roleEn: "Undergraduate Researcher", rolePt: "Pesquisadora de iniciação científica", projectEn: "Bioinformatics and genome assembly.", projectPt: "Bioinformática e montagem de genomas." },
+  { name: "Emily Kathrin Ribeiro Silva", roleEn: "Undergraduate Researcher", rolePt: "Pesquisadora de iniciação científica", projectEn: "Bioinformatics and genome assembly.", projectPt: "Bioinformática e montagem de genomas.", photo: "/mika.jpg", profile: "https://bv.fapesp.br/pt/pesquisador/752642/emily-kathrin-ribeiro-silva/" },
 ];
 
 const alumniGroups = [
@@ -148,6 +147,7 @@ const alumniGroups = [
       ["Luiz Fernando Mendes", "/alumni/luiz-mendes.jpg", "https://www.linkedin.com/in/dr-luiz-fernando-mendes-phd-usp-0aaab827a/"],
       ["Olivia Domingues", "/alumni/olivia-domingues.jpg", "https://br.linkedin.com/in/olivia-domingues-bazito-23862431"],
       ["Rodrigo Pimenta Carvalho", "/alumni/rodrigo-carvalho.jpg", "https://br.linkedin.com/in/pimentarc"],
+      ["Samir V. F. Atum", "/samir-atum-2026.jpg", "http://lattes.cnpq.br/8022005156291218"],
       ["Tatiana Araújo Pereira", "/alumni/tatiana-pereira.jpg", "https://br.linkedin.com/in/tatiana-araujo-pereira-b566a713/pt"],
     ],
   },
