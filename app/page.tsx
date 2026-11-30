@@ -131,7 +131,7 @@ const alumniGroups = [
   {
     en: "Former postdoctoral researchers", pt: "Ex-pesquisadores de pós-doutorado",
     members: [
-      ["Douglas M. M. Soares", "/alumni/douglas-soares.png", "https://scholar.google.com/citations?user=u0U0SOcAAAAJ&hl=pt-BR"],
+      ["Douglas M. M. Soares", "/alumni/douglas-soares.jpg", "https://scholar.google.com/citations?user=u0U0SOcAAAAJ&hl=pt-BR"],
       ["Kevin A. J. Bayle", "/alumni/kevin-bayle.jpeg", "https://pe.linkedin.com/in/kevin-bayle-5b026487"],
     ],
   },
