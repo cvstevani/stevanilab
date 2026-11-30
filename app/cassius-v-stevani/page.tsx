@@ -2,7 +2,7 @@ import { sortedCollaborators } from "../collaborators";
 
 const indicators = [
   ["FAPESP", "https://bv.fapesp.br/pt/pesquisador/2578/"],
-  ["Lattes CV", "http://buscatextual.cnpq.br/buscatextual/cv?id=9931178094449488"],
+  ["Lattes CV", "https://busca-cv-lattes.cnpq.br/curriculo/9931178094449488"],
   ["Google Scholar", "https://scholar.google.com/citations?user=-VZKVnoAAAAJ&hl=en"],
   ["Web of Science", "https://www.webofscience.com/wos/author/record/B-9465-2012"],
   ["Scopus", "https://www.scopus.com/authid/detail.uri?authorId=6602610084"],
